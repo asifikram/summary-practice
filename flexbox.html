@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            gap: 20px;
+        }
+        .post{
+            background-color:seagreen ;
+            padding: 20px;
+            width: 50%;
+        }
+
+        button{
+            background-color: blue;
+            padding: 5px;
+        }
+
+        @media screen and (max-width:576px) {
+           .container{
+            flex-direction: column;
+            
+           }
+           .post{
+            background-color: skyblue;
+            
+            width: 100%;
+           }            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="post">
+            <img src="pizza.png" alt="">
+            <h1>Post Titile Will Be Here</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore sint inventore reprehenderit consequatur doloribus maiores totam soluta adipisci non at nemo iste, id quidem saepe rerum cum veritatis repellat similique, itaque nihil. Alias, debitis vel?</p>
+            <button>Read More</button>
+        </div>
+        <div class="post">
+            <img src="pizza.png" alt="">
+            <h1>Post Title Will Be Here</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odio, architecto modi voluptatum obcaecati dolorem magnam amet earum error est porro quod provident explicabo vero laboriosam aliquam eaque corporis atque! Quos numquam ut officia molestias voluptatum!</p>
+            <button>Read More</button>
+        </div>
+    </div>
+</body>
+</html>

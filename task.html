@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 20px;
+        }
+
+        .post img{
+            width: 50%;
+            height: auto;
+        }
+
+        .post{
+            background-color: skyblue;
+            padding: 20px;
+        }
+
+        @media screen and (max-width:576px) {
+            .container{
+                grid-template-columns: repeat(1,1fr);
+                flex-direction: column-reverse;
+            }
+
+            .post{
+                background-color: seagreen;
+                text-align: center;
+            }
+        }
+    
+            
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="post">
+            <img src="pizza.png" alt="">
+            <h1>why do we use it?</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat libero, ea architecto quisquam adipisci est aut porro inventore in doloribus harum reprehenderit. Corporis maxime tempore veniam possimus, dignissimos vitae quam! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laudantium, sed? Magni, quisquam!</p>
+        </div>
+        <div class="post">
+            <img src="pizza.png" alt="">
+            <h1>why do we use it?</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat libero, ea architecto quisquam adipisci est aut porro inventore in doloribus harum reprehenderit. Corporis maxime tempore veniam possimus, dignissimos vitae quam! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laudantium, sed? Magni, quisquam!</p>
+        </div>
+        <div class="post">
+            <img src="pizza.png" alt="">
+            <h1>why do we use it?</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat libero, ea architecto quisquam adipisci est aut porro inventore in doloribus harum reprehenderit. Corporis maxime tempore veniam possimus, dignissimos vitae quam! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laudantium, sed? Magni, quisquam!</p>
+        </div>
+        <div class="post">
+            <img src="pizza.png" alt="">
+            <h1>why do we use it?</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat libero, ea architecto quisquam adipisci est aut porro inventore in doloribus harum reprehenderit. Corporis maxime tempore veniam possimus, dignissimos vitae quam! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laudantium, sed? Magni, quisquam!</p>
+        </div>
+        
+    </div>
+        
+</body>
+</html>
